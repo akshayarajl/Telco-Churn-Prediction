@@ -179,6 +179,35 @@ div[data-testid="stAlert"] {
     color: #667085;
     font-size: 0.92rem;
 }
+
+/* Prediction result message */
+div[data-testid="stAlert"] {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+    border: 1px solid #D9DDE3 !important;
+}
+
+div[data-testid="stAlert"] p {
+    color: #000000 !important;
+}
+
+/* Customer View Details section */
+div[data-testid="stExpander"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #D9DDE3 !important;
+    border-radius: 10px;
+}
+
+div[data-testid="stExpander"] summary {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+}
+
+div[data-testid="stExpander"] summary span,
+div[data-testid="stExpander"] p {
+    color: #000000 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
